@@ -21,6 +21,8 @@
 
 </div>
 
+**项目来源：** 本项目基于 [xiaoyaowx/lucky-draw](https://github.com/xiaoyaowx/lucky-draw) 修改，沿用 [MIT 许可证](LICENSE)。
+
 ---
 
 ## 功能特性
