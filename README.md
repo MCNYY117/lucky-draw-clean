@@ -67,8 +67,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/xiaoyaowx/lucky-draw.git
-cd lucky-draw
+git clone https://github.com/MCNYY117/lucky-draw-clean.git
+cd lucky-draw-clean
 
 # 安装依赖
 npm install
@@ -319,7 +319,7 @@ npm run build && npm run start
 ### 目录结构
 
 ```
-lucky-draw/
+lucky-draw-clean/
 ├── app/                      # Next.js 应用
 │   ├── admin/                # 管理后台
 │   │   ├── page.tsx
